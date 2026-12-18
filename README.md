@@ -112,8 +112,7 @@ Through this project, I gained practical knowledge of Python, NumPy, Pandas, Mat
 ## 👨‍💻 Author
 
 **Kiran Patel**
-
-Computer Engineering Student
+Information Technology  Student
 
 ## 🔖 Tags
 
